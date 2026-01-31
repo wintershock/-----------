@@ -1,0 +1,25 @@
+database:
+  type: mysql
+  host: localhost
+  port: 3306
+  name: stock_data
+  user: your_username
+  password: your_password
+  
+backtest:
+  initial_capital: 100000
+  commission_rate: 0.0003
+  slippage: 0.0001
+  
+indicators:
+  donchian:
+    window: 20
+  quantile:
+    window: 20
+    lower_quantile: 0.05
+    upper_quantile: 0.95
+    min_width: 0.01
+  bollinger:
+    window: 20
+    num_std: 2.0
+    bandwidth_threshold: 0.1
